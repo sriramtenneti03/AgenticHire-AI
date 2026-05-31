@@ -1,0 +1,10 @@
+{
+  "interview": {
+    "subject": "Interview invitation for {{jobTitle}}",
+    "body": "Hello {{candidateName}}, we would like to invite you to interview for {{jobTitle}}."
+  },
+  "rejection": {
+    "subject": "Update on your {{jobTitle}} application",
+    "body": "Hello {{candidateName}}, thank you for applying. We are not moving forward at this time."
+  }
+}

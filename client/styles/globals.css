@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 220 25% 14%;
+  --border: 214 20% 88%;
+  --primary: 172 65% 32%;
+  --muted: 210 16% 94%;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+input,
+textarea,
+select {
+  @apply rounded-md border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100;
+}
+
+button {
+  @apply transition-colors;
+}

@@ -1,0 +1,20 @@
+{
+  "decisions": [
+    {
+      "status": "shortlisted",
+      "recommendation": "Shortlist",
+      "min_score": 80
+    },
+    {
+      "status": "hold",
+      "recommendation": "Hold",
+      "min_score": 60,
+      "max_score": 79
+    },
+    {
+      "status": "rejected",
+      "recommendation": "Reject",
+      "max_score": 59
+    }
+  ]
+}
